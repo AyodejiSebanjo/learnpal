@@ -70,6 +70,9 @@ p {
   line-height: 1.6;
 }
 
+a{
+  text-decoration: none;
+}
 /* BUTTON STYLES */
 .btn-primary,
 .btn-secondary {
@@ -343,6 +346,10 @@ nav a {
 
 /* Registration Page */
 
+.logo a{
+  color: var(--primary-color);
+}
+
 .signup-page {
   width: 100%;
   margin: auto;
@@ -459,14 +466,14 @@ label {
 }
 
 input {
-  padding: 10px 16px;
+  padding: 16px 16px;
   border-radius: 10px;
   border: 1px solid var(--stroke);
   outline: none;
 }
 
 input:focus {
-  padding: 10px 16px;
+  padding: 16px 16px;
   border-radius: 10px;
   border: 1px solid var(--primary-color);
   outline: none;

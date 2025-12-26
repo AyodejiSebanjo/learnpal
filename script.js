@@ -125,14 +125,23 @@ function validateForm() {
 
 
 
-let age1 = 31;
-let age2 = 20;
-let age3 = 28;
 
-function averageAge(){
-  let calc = (age1 + age2 + age3)/3
-  console.log(calc);
-  
+// a function to calculate the total price of items
+
+function totalPriceOfAnyTwoItems(price1, price2){
+    let sumOfPrice = price1 + price2
+    console.log(sumOfPrice);
+    
 }
 
-averageAge()
+totalPriceOfAnyTwoItems(200, 300);
+totalPriceOfAnyTwoItems(4500, 900)
+
+
+function greetUsers(firstName){
+  let message = `Hi ${firstName}, welcome back!`;
+ return message;
+}
+
+console.log(greetUsers("Jacob"));
+
