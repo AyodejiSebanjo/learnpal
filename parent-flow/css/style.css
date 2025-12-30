@@ -1,0 +1,257 @@
+* {
+  box-sizing: border-box;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  background: #f9fafb;
+  color: #111827;
+}
+
+/* SIDEBAR */
+.sidebar {
+  width: 240px;
+  background: #ffffff;
+  border-right: 1px solid #e5e7eb;
+  padding: 24px;
+  height: 100vh;
+}
+
+.logo {
+  margin-bottom: 32px;
+  color: #2563eb;
+}
+
+.sidebar nav a {
+  display: block;
+  padding: 10px 12px;
+  text-decoration: none;
+  color: #374151;
+  border-radius: 8px;
+  margin-bottom: 6px;
+}
+
+.sidebar nav a.active,
+.sidebar nav a:hover {
+  background: #eef2ff;
+  color: #1d4ed8;
+}
+
+/* MAIN */
+.main {
+  flex: 1;
+  padding: 32px;
+}
+
+/* HEADER */
+.header h1 {
+  margin-bottom: 4px;
+}
+
+.header p {
+  color: #6b7280;
+}
+
+/* STATUS OVERVIEW */
+.status-overview {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  margin: 32px 0;
+}
+
+.status-card {
+  padding: 20px;
+  border-radius: 12px;
+  background: white;
+}
+
+.status-card.green { border-left: 6px solid #16a34a; }
+.status-card.yellow { border-left: 6px solid #f59e0b; }
+.status-card.red { border-left: 6px solid #dc2626; }
+
+/* ALERTS */
+.alerts h2 {
+  margin-bottom: 12px;
+}
+
+.alert {
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+  margin-bottom: 12px;
+}
+
+.alert.warning { border-left: 5px solid #f59e0b; }
+.alert.success { border-left: 5px solid #16a34a; }
+
+.alert button {
+  margin-top: 10px;
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+}
+
+/* ACTIONS */
+.actions ul {
+  list-style: none;
+  padding: 0;
+}
+
+.actions li {
+  background: white;
+  padding: 12px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+/* CHILDREN */
+.children {
+  margin-top: 32px;
+}
+
+.child-card {
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.child-card span {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+.status.green { color: #16a34a; }
+.status.yellow { color: #f59e0b; }
+
+.child-card button {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid #2563eb;
+  background: none;
+  color: #2563eb;
+  cursor: pointer;
+}
+
+
+
+
+
+/* CHILD STATUS */
+.child-status {
+  margin-bottom: 32px;
+}
+
+/* SUBJECTS */
+.subjects {
+  margin-top: 32px;
+}
+
+.subject-card {
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.subject-card.warning { border-left: 5px solid #f59e0b; }
+.subject-card.success { border-left: 5px solid #16a34a; }
+.subject-card.neutral { border-left: 5px solid #3b82f6; }
+
+.subject-card button {
+  padding: 8px 14px;
+  border-radius: 8px;
+  border: 1px solid #2563eb;
+  background: none;
+  color: #2563eb;
+  cursor: pointer;
+}
+
+
+
+/* SUBJECT STATUS */
+.subject-status {
+  margin-bottom: 32px;
+}
+
+/* INSIGHT BLOCK */
+.insight-block {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 32px;
+}
+
+.insight-block p {
+  color: #374151;
+  line-height: 1.6;
+}
+
+/* TOPICS */
+.topics {
+  margin-bottom: 32px;
+}
+
+.topic-item {
+  background: white;
+  padding: 14px 16px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.topic-item.warning { border-left: 5px solid #f59e0b; }
+.topic-item.success { border-left: 5px solid #16a34a; }
+
+/* TEACHER NOTE */
+.teacher-note {
+  background: #f0f9ff;
+  padding: 20px;
+  border-radius: 12px;
+  margin-bottom: 32px;
+}
+
+.teacher-note p {
+  color: #1e3a8a;
+  font-style: italic;
+}
+
+/* SUBJECT CTA */
+.subject-cta {
+  display: flex;
+  gap: 12px;
+}
+
+.subject-cta .primary {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.subject-cta .secondary {
+  background: none;
+  border: 1px solid #2563eb;
+  color: #2563eb;
+  padding: 10px 18px;
+  border-radius: 10px;
+  cursor: pointer;
+}

@@ -1,0 +1,90 @@
+/* STUDENT BASE */
+body.student {
+  background: #fefefe;
+}
+
+/* HEADER */
+.student-header {
+  padding: 24px;
+  background: #e0f2fe;
+  text-align: center;
+}
+
+.student-header h1 {
+  margin-bottom: 6px;
+}
+
+/* DAILY GOAL */
+.daily-goal {
+  background: #fff7ed;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 16px;
+}
+
+.goal-progress {
+  background: #fde68a;
+  height: 10px;
+  border-radius: 999px;
+  margin-top: 10px;
+}
+
+.goal-bar {
+  width: 50%;
+  height: 100%;
+  background: #f59e0b;
+  border-radius: 999px;
+}
+
+/* SUBJECTS */
+.student-subjects {
+  padding: 20px;
+}
+
+.subject-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 16px;
+}
+
+.subject-card {
+  padding: 20px;
+  border-radius: 18px;
+  color: white;
+  text-decoration: none;
+  text-align: center;
+}
+
+.subject-card span {
+  display: block;
+  margin-top: 10px;
+}
+
+/* SUBJECT COLORS */
+.subject-card.math { background: #6366f1; }
+.subject-card.english { background: #10b981; }
+.subject-card.science { background: #f97316; }
+
+/* STREAK */
+.learning-streak {
+  background: #f0fdf4;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 16px;
+  text-align: center;
+}
+
+/* CTA */
+.student-cta {
+  padding: 20px;
+  text-align: center;
+}
+
+.primary-btn {
+  background: #2563eb;
+  color: white;
+  padding: 14px 24px;
+  border-radius: 999px;
+  text-decoration: none;
+  font-size: 18px;
+}

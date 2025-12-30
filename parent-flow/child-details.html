@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Child Details</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- SIDEBAR (same as dashboard) -->
+<aside class="sidebar">
+  <h2 class="logo">LearnPal</h2>
+
+  <nav>
+    <a href="index.html">Dashboard</a>
+    <a href="child-details.html" class="active">Children</a>
+    <a href="subject-detail.html">Subjects</a>
+    <a href="#">Messages</a>
+    <a href="#">Settings</a>
+  </nav>
+</aside>
+
+<!-- MAIN -->
+<main class="main">
+
+  <!-- HEADER -->
+  <header class="header">
+    <h1>Kemi’s Learning Overview</h1>
+    <p>Age 8 · Primary 3</p>
+  </header>
+
+  <!-- CURRENT STATUS -->
+  <section class="child-status">
+    <div class="status-card yellow">
+      <h3>Needs Attention</h3>
+      <p>Kemi is currently struggling with Mathematics (Fractions).</p>
+    </div>
+  </section>
+
+  <!-- KEY INSIGHTS -->
+  <section class="alerts">
+    <h2>Key Insights</h2>
+
+    <div class="alert warning">
+      <strong>⚠ Mathematics</strong>
+      <p>Missed 3 fraction assignments this week.</p>
+    </div>
+
+    <div class="alert success">
+      <strong>✅ English</strong>
+      <p>Reading comprehension has improved significantly.</p>
+    </div>
+  </section>
+
+  <!-- SUBJECT OVERVIEW -->
+  <section class="subjects">
+    <h2>Subjects</h2>
+
+    <div class="subject-card warning">
+      <div>
+        <h3>Mathematics</h3>
+        <p>Needs help with fractions</p>
+      </div>
+      <button>View subject</button>
+    </div>
+
+    <div class="subject-card success">
+      <div>
+        <h3>English Language</h3>
+        <p>Strong improvement</p>
+      </div>
+      <button>View subject</button>
+    </div>
+
+    <div class="subject-card neutral">
+      <div>
+        <h3>Basic Science</h3>
+        <p>On track</p>
+      </div>
+      <button>View subject</button>
+    </div>
+  </section>
+
+  <!-- RECOMMENDED ACTIONS -->
+  <section class="actions">
+    <h2>How you can help this week</h2>
+
+    <ul>
+      <li>
+        <input type="checkbox" />
+        Spend 15 minutes practising fractions
+      </li>
+      <li>
+        <input type="checkbox" />
+        Review missed Math lessons
+      </li>
+      <li>
+        <input type="checkbox" />
+        Encourage daily reading (10 mins)
+      </li>
+    </ul>
+  </section>
+
+</main>
+
+</body>
+</html>

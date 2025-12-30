@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/css/student.css">
+    <title>Student Portal - Learning Platform</title>
+
+  </head>
+  <body>
+    <!-- Top Navigation -->
+    <div class="top-nav">
+      <div class="logo">📚 LearnHub</div>
+      <div class="nav-right">
+        <button class="icon-btn">🔍</button>
+        <button class="icon-btn">
+          🔔
+          <span class="badge">3</span>
+        </button>
+        <button class="icon-btn">
+          💬
+          <span class="badge">2</span>
+        </button>
+        <div class="user-profile">
+          <div class="avatar">JD</div>
+          <span>John Doe</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="main-container">
+      <!-- Sidebar -->
+      <div class="sidebar">
+        <div class="nav-item active" data-page="dashboard">
+          <span class="nav-icon">🏠</span>
+          <span>Dashboard</span>
+        </div>
+        <div class="nav-item" data-page="courses">
+          <span class="nav-icon">📚</span>
+          <span>My Courses</span>
+        </div>
+        <div class="nav-item" data-page="assignments">
+          <span class="nav-icon">📝</span>
+          <span>Assignments</span>
+        </div>
+        <div class="nav-item" data-page="grades">
+          <span class="nav-icon">📊</span>
+          <span>Grades</span>
+        </div>
+        <div class="nav-item">
+          <span class="nav-icon">📅</span>
+          <span>Calendar</span>
+        </div>
+        <div class="nav-item">
+          <span class="nav-icon">⚙️</span>
+          <span>Settings</span>
+        </div>
+      </div>
+
+      <!-- Content Area -->
+      <div class="content">
+        <!-- Dashboard Page -->
+        <div class="page active" id="dashboard">
+          <div class="welcome-section">
+            <h1>Welcome back, John! 👋</h1>
+            <p>You're doing great! Keep up the excellent work.</p>
+          </div>
+
+          <div class="stats-grid">
+            <div class="stat-card">
+              <h3>Active Courses</h3>
+              <div class="number">6</div>
+            </div>
+            <div class="stat-card">
+              <h3>Completed Lessons</h3>
+              <div class="number">42</div>
+            </div>
+            <div class="stat-card">
+              <h3>Assignments Due</h3>
+              <div class="number">5</div>
+            </div>
+            <div class="stat-card">
+              <h3>Average Grade</h3>
+              <div class="number">87%</div>
+            </div>
+          </div>
+
+          <h2 class="section-title">My Courses</h2>
+          <div class="course-grid">
+            <div class="course-card" onclick="viewCourse('Mathematics')">
+              <div
+                class="course-header"
+                style="
+                  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                "
+              >
+                📐
+              </div>
+              <div class="course-body">
+                <h3 class="course-title">Mathematics</h3>
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: 75%"></div>
+                </div>
+                <p class="progress-text">75% Complete • 12 of 16 lessons</p>
+              </div>
+            </div>
+
+            <div class="course-card" onclick="viewCourse('Science')">
+              <div
+                class="course-header"
+                style="
+                  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+                "
+              >
+                🔬
+              </div>
+              <div class="course-body">
+                <h3 class="course-title">Science</h3>
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: 60%"></div>
+                </div>
+                <p class="progress-text">60% Complete • 9 of 15 lessons</p>
+              </div>
+            </div>
+
+            <div class="course-card" onclick="viewCourse('English')">
+              <div
+                class="course-header"
+                style="
+                  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+                "
+              >
+                📖
+              </div>
+              <div class="course-body">
+                <h3 class="course-title">English Literature</h3>
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: 85%"></div>
+                </div>
+                <p class="progress-text">85% Complete • 17 of 20 lessons</p>
+              </div>
+            </div>
+
+            <div class="course-card" onclick="viewCourse('History')">
+              <div
+                class="course-header"
+                style="
+                  background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+                "
+              >
+                🏛️
+              </div>
+              <div class="course-body">
+                <h3 class="course-title">World History</h3>
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: 45%"></div>
+                </div>
+                <p class="progress-text">45% Complete • 7 of 18 lessons</p>
+              </div>
+            </div>
+          </div>
+
+          <h2 class="section-title">Upcoming Assignments</h2>
+          <div class="assignment-card">
+            <div class="assignment-header">
+              <div>
+                <h3 class="assignment-title">Algebra Problem Set</h3>
+                <p class="assignment-subject">Mathematics</p>
+              </div>
+              <span class="due-date">Due: Tomorrow</span>
+            </div>
+            <p class="assignment-description">
+              Complete exercises 1-20 on quadratic equations
+            </p>
+            <div class="assignment-footer">
+              <span class="status-badge status-not-started">Not Started</span>
+              <button
+                class="btn btn-primary"
+                onclick="navigateTo('assignments')"
+              >
+                View Details
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Courses Page -->
+        <div class="page" id="courses">
+          <h1 class="section-title">My Courses</h1>
+          <div class="course-grid">
+            <div class="course-card" onclick="viewCourse('Mathematics')">
+              <div
+                class="course-header"
+                style="
+                  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                "
+              >
+                📐
+              </div>
+              <div class="course-body">
+                <h3 class="course-title">Mathematics</h3>
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: 75%"></div>
+                </div>
+                <p class="progress-text">75% Complete • 12 of 16 lessons</p>
+              </div>
+            </div>
+
+            <div class="course-card" onclick="viewCourse('Science')">
+              <div
+                class="course-header"
+                style="
+                  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+                "
+              >
+                🔬
+              </div>
+              <div class="course-body">
+                <h3 class="course-title">Science</h3>
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: 60%"></div>
+                </div>
+                <p class="progress-text">60% Complete • 9 of 15 lessons</p>
+              </div>
+            </div>
+
+            <div class="course-card" onclick="viewCourse('English')">
+              <div
+                class="course-header"
+                style="
+                  background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+                "
+              >
+                📖
+              </div>
+              <div class="course-body">
+                <h3 class="course-title">English Literature</h3>
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: 85%"></div>
+                </div>
+                <p class="progress-text">85% Complete • 17 of 20 lessons</p>
+              </div>
+            </div>
+
+            <div class="course-card" onclick="viewCourse('History')">
+              <div
+                class="course-header"
+                style="
+                  background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+                "
+              >
+                🏛️
+              </div>
+              <div class="course-body">
+                <h3 class="course-title">World History</h3>
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: 45%"></div>
+                </div>
+                <p class="progress-text">45% Complete • 7 of 18 lessons</p>
+              </div>
+            </div>
+
+            <div class="course-card" onclick="viewCourse('Computer Science')">
+              <div
+                class="course-header"
+                style="
+                  background: linear-gradient(135deg, #30cfd0 0%, #330867 100%);
+                "
+              >
+                💻
+              </div>
+              <div class="course-body">
+                <h3 class="course-title">Computer Science</h3>
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: 55%"></div>
+                </div>
+                <p class="progress-text">55% Complete • 11 of 20 lessons</p>
+              </div>
+            </div>
+
+            <div class="course-card" onclick="viewCourse('Art')">
+              <div
+                class="course-header"
+                style="
+                  background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+                "
+              >
+                🎨
+              </div>
+              <div class="course-body">
+                <h3 class="course-title">Art & Design</h3>
+                <div class="progress-bar">
+                  <div class="progress-fill" style="width: 90%"></div>
+                </div>
+                <p class="progress-text">90% Complete • 9 of 10 lessons</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Course View Page -->
+        <div class="page" id="course-view">
+          <button class="back-button" onclick="navigateTo('courses')">
+            ← Back to Courses
+          </button>
+          <h1 class="section-title" id="course-title">Mathematics</h1>
+          <div class="lesson-list">
+            <div class="lesson-item" onclick="playLesson(1)">
+              <div class="lesson-info">
+                <div class="lesson-icon">▶️</div>
+                <div class="lesson-details">
+                  <h4>Lesson 1: Introduction to Algebra</h4>
+                  <p class="lesson-meta">Duration: 25 mins • Video Lesson</p>
+                </div>
+              </div>
+              <span class="status-badge status-completed">Completed</span>
+            </div>
+
+            <div class="lesson-item" onclick="playLesson(2)">
+              <div class="lesson-info">
+                <div class="lesson-icon">▶️</div>
+                <div class="lesson-details">
+                  <h4>Lesson 2: Linear Equations</h4>
+                  <p class="lesson-meta">Duration: 30 mins • Video Lesson</p>
+                </div>
+              </div>
+              <span class="status-badge status-completed">Completed</span>
+            </div>
+
+            <div class="lesson-item" onclick="playLesson(3)">
+              <div class="lesson-info">
+                <div class="lesson-icon">▶️</div>
+                <div class="lesson-details">
+                  <h4>Lesson 3: Quadratic Equations</h4>
+                  <p class="lesson-meta">Duration: 35 mins • Video Lesson</p>
+                </div>
+              </div>
+              <span class="status-badge status-in-progress">In Progress</span>
+            </div>
+
+            <div class="lesson-item" onclick="playLesson(4)">
+              <div class="lesson-info">
+                <div class="lesson-icon">▶️</div>
+                <div class="lesson-details">
+                  <h4>Lesson 4: Polynomials</h4>
+                  <p class="lesson-meta">Duration: 40 mins • Video Lesson</p>
+                </div>
+              </div>
+              <span class="status-badge status-not-started">Not Started</span>
+            </div>
+
+            <div class="lesson-item" onclick="playLesson(5)">
+              <div class="lesson-info">
+                <div class="lesson-icon">▶️</div>
+                <div class="lesson-details">
+                  <h4>Lesson 5: Factoring</h4>
+                  <p class="lesson-meta">Duration: 28 mins • Video Lesson</p>
+                </div>
+              </div>
+              <span class="status-badge status-not-started">Not Started</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Lesson Player Page -->
+        <div class="page" id="lesson-player">
+          <button class="back-button" onclick="navigateTo('course-view')">
+            ← Back to Lessons
+          </button>
+          <div class="lesson-player">
+            <div class="video-container">
+              🎥 Video Player<br />
+              <small>(Video would play here)</small>
+            </div>
+            <div class="lesson-content">
+              <h2>Lesson 3: Quadratic Equations</h2>
+              <p class="lesson-text">
+                In this lesson, we'll explore quadratic equations, which are
+                polynomial equations of degree 2. A quadratic equation takes the
+                form ax² + bx + c = 0, where a, b, and c are constants and a ≠
+                0.
+              </p>
+              <p class="lesson-text">
+                Quadratic equations can be solved using several methods
+                including factoring, completing the square, or using the
+                quadratic formula. The quadratic formula is: x = (-b ± √(b² -
+                4ac)) / 2a
+              </p>
+              <p class="lesson-text">
+                Understanding quadratic equations is fundamental to algebra and
+                has applications in physics, engineering, and many other fields.
+                Practice solving various quadratic equations to master this
+                concept.
+              </p>
+              <div class="lesson-actions">
+                <button class="btn btn-secondary" onclick="previousLesson()">
+                  ← Previous Lesson
+                </button>
+                <button class="btn btn-success" onclick="markComplete()">
+                  Mark as Complete
+                </button>
+                <button class="btn btn-primary" onclick="nextLesson()">
+                  Next Lesson →
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Assignments Page -->
+        <div class="page" id="assignments">
+          <h1 class="section-title">Assignments</h1>
+          <div class="assignment-tabs">
+            <button class="tab active" onclick="filterAssignments('todo')">
+              To Do (3)
+            </button>
+            <button class="tab" onclick="filterAssignments('submitted')">
+              Submitted (5)
+            </button>
+            <button class="tab" onclick="filterAssignments('graded')">
+              Graded (8)
+            </button>
+          </div>
+
+          <div id="todo-assignments">
+            <div class="assignment-card">
+              <div class="assignment-header">
+                <div>
+                  <h3 class="assignment-title">Algebra Problem Set</h3>
+                  <p class="assignment-subject">Mathematics • Grade 10</p>
+                </div>
+                <span class="due-date">Due: Tomorrow, 11:59 PM</span>
+              </div>
+              <p class="assignment-description">
+                Complete exercises 1-20 on quadratic equations from Chapter 3.
+                Show all your work and explain your reasoning for each problem.
+              </p>
+              <div class="assignment-footer">
+                <span class="status-badge status-not-started">Not Started</span>
+                <button class="btn btn-primary" onclick="submitAssignment(1)">
+                  Start Assignment
+                </button>
+              </div>
+            </div>
+
+            <div class="assignment-card">
+              <div class="assignment-header">
+                <div>
+                  <h3 class="assignment-title">Photosynthesis Lab Report</h3>
+                  <p class="assignment-subject">Science • Biology</p>
+                </div>
+                <span class="due-date">Due: Dec 31, 2025</span>
+              </div>
+              <p class="assignment-description">
+                Write a detailed lab report on the photosynthesis experiment
+                conducted in class. Include hypothesis, methodology, results,
+                and conclusions.
+              </p>
+              <div class="assignment-footer">
+                <span class="status-badge status-not-started">Not Started</span>
+                <button class="btn btn-primary" onclick="submitAssignment(2)">
+                  Start Assignment
+                </button>
+              </div>
+            </div>
+
+            <div class="assignment-card">
+              <div class="assignment-header">
+                <div>
+                  <h3 class="assignment-title">Shakespeare Essay</h3>
+                  <p class="assignment-subject">English Literature</p>
+                </div>
+                <span class="due-date">Due: Jan 5, 2026</span>
+              </div>
+              <p class="assignment-description">
+                Write a 1000-word essay analyzing the themes in Romeo and
+                Juliet. Focus on at least two major themes and support with
+                textual evidence.
+              </p>
+              <div class="assignment-footer">
+                <span class="status-badge status-not-started">Not Started</span>
+                <button class="btn btn-primary" onclick="submitAssignment(3)">
+                  Start Assignment
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Assignment Submission Page -->
+        <div class="page" id="assignment-submission">
+          <button class="back-button" onclick="navigateTo('assignments')">
+            ← Back to Assignments
+          </button>
+          <h1 class="section-title">Submit Assignment</h1>
+          <div class="assignment-card" style="margin-bottom: 20px">
+            <h3 class="assignment-title">Algebra Problem Set</h3>
+            <p class="assignment-subject">Mathematics • Grade 10</p>
+            <p class="assignment-description" style="margin-top: 10px">
+              Complete exercises 1-20 on quadratic equations from Chapter 3.
+              Show all your work and explain your reasoning for each problem.
+            </p>
+            <p style="color: #ef4444; margin-top: 10px">
+              <strong>Due: Tomorrow, 11:59 PM</strong>
+            </p>
+          </div>
+
+          <div class="submission-form">
+            <div class="form-group">
+              <label>Submission Type</label>
+              <div style="display: flex; gap: 10px">
+                <button
+                  class="tab active"
+                  onclick="switchSubmissionType('text')"
+                >
+                  Text Entry
+                </button>
+                <button class="tab" onclick="switchSubmissionType('file')">
+                  File Upload
+                </button>
+              </div>
+            </div>
+
+            <div id="text-submission">
+              <div class="form-group">
+                <label>Your Answer</label>
+                <textarea placeholder="Type your answer here..."></textarea>
+              </div>
+            </div>
+
+            <div id="file-submission" style="display: none">
+              <div class="form-group">
+                <label>Upload Your Work</label>
+                <div
+                  class="file-upload"
+                  onclick="document.getElementById('file-input').click()"
+                >
+                  <input type="file" id="file-input" />
+                  📎<br />
+                  Click to upload or drag and drop<br />
+                  <small>PDF, DOC, DOCX (Max 10MB)</small>
+                </div>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label>Comments (Optional)</label>
+              <textarea
+                placeholder="Add any comments for your teacher..."
+                style="min-height: 80px"
+              ></textarea>
+            </div>
+
+            <div class="lesson-actions">
+              <button
+                class="btn btn-secondary"
+                onclick="navigateTo('assignments')"
+              >
+                Save as Draft
+              </button>
+              <button class="btn btn-success" onclick="confirmSubmit()">
+                Submit Assignment
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Grades Page -->
+        <div class="page" id="grades">
+          <h1 class="section-title">My Grades</h1>
+          <div class="grades-container">
+            <div class="grade-summary">
+              <div class="grade-card">
+                <div class="grade">87%</div>
+                <div class="label">Overall Average</div>
+              </div>
+              <div class="grade-card">
+                <div class="grade">A-</div>
+                <div class="label">Current GPA</div>
+              </div>
+              <div class="grade-card">
+                <div class="grade">16</div>
+                <div class="label">Assignments Graded</div>
+              </div>
+              <div class="grade-card">
+                <div class="grade">92%</div>
+                <div class="label">Highest Grade</div>
+              </div>
+            </div>
+
+            <h2 style="margin-top: 30px; margin-bottom: 20px">
+              Grades by Subject
+            </h2>
+            <div class="subject-grades">
+              <div class="subject-grade-item">
+                <div>
+                  <div class="subject-name">📐 Mathematics</div>
+                  <small style="color: #666">8 assignments graded</small>
+                </div>
+                <div class="grade-value">85%</div>
+              </div>
+
+              <div class="subject-grade-item">
+                <div>
+                  <div class="subject-name">🔬 Science</div>
+                  <small style="color: #666">6 assignments graded</small>
+                </div>
+                <div class="grade-value">88%</div>
+              </div>
+
+              <div class="subject-grade-item">
+                <div>
+                  <div class="subject-name">📖 English Literature</div>
+                  <small style="color: #666">10 assignments graded</small>
+                </div>
+                <div class="grade-value">92%</div>
+              </div>
+
+              <div class="subject-grade-item">
+                <div>
+                  <div class="subject-name">🏛️ World History</div>
+                  <small style="color: #666">5 assignments graded</small>
+                </div>
+                <div class="grade-value">83%</div>
+              </div>
+
+              <div class="subject-grade-item">
+                <div>
+                  <div class="subject-name">💻 Computer Science</div>
+                  <small style="color: #666">7 assignments graded</small>
+                </div>
+                <div class="grade-value">90%</div>
+              </div>
+
+              <div class="subject-grade-item">
+                <div>
+                  <div class="subject-name">🎨 Art & Design</div>
+                  <small style="color: #666">4 assignments graded</small>
+                </div>
+                <div class="grade-value">95%</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="/js/auth.js"></script>
+    <script src="/js/student.js"></script>
+  </body>
+</html>

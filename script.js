@@ -125,23 +125,43 @@ function validateForm() {
 
 
 
+// FAQ 
+
+document.addEventListener("DOMContentLoaded", () => {
+  const questions = document.querySelectorAll(".faq-question");
+
+  questions.forEach((question) => {
+    question.addEventListener("click", () => {
+      const answer = question.nextElementSibling;
+
+      if (answer.style.display === "block") {
+        answer.style.display = "none";
+      } else {
+        answer.style.display = "block";
+      }
+    });
+  });
+});
+
+
+
 
 // a function to calculate the total price of items
 
-function totalPriceOfAnyTwoItems(price1, price2){
-    let sumOfPrice = price1 + price2
-    console.log(sumOfPrice);
+// function totalPriceOfAnyTwoItems(price1, price2){
+//     let sumOfPrice = price1 + price2
+//     console.log(sumOfPrice);
     
-}
+// }
 
-totalPriceOfAnyTwoItems(200, 300);
-totalPriceOfAnyTwoItems(4500, 900)
+// totalPriceOfAnyTwoItems(200, 300);
+// totalPriceOfAnyTwoItems(4500, 900)
 
 
-function greetUsers(firstName){
-  let message = `Hi ${firstName}, welcome back!`;
- return message;
-}
+// function greetUsers(firstName){
+//   let message = `Hi ${firstName}, welcome back!`;
+//  return message;
+// }
 
-console.log(greetUsers("Jacob"));
+// console.log(greetUsers("Jacob"));
 

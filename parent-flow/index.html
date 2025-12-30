@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Parent Dashboard</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+  <h2 class="logo">LearnPal</h2>
+
+   <nav>
+    <a href="index.html" class="active">Dashboard</a>
+    <a href="child-details.html">Children</a>
+    <a  href="subject-detail.html">Subjects</a>
+    <a href="#">Messages</a>
+    <a href="#">Settings</a>
+  </nav>
+</aside>
+
+<!-- MAIN CONTENT -->
+<main class="main">
+
+  <!-- HEADER -->
+  <header class="header">
+    <h1>Good morning, Mrs. Kemi 👋</h1>
+    <p>Here’s how your children are doing today</p>
+  </header>
+
+  <!-- STATUS OVERVIEW -->
+  <section class="status-overview">
+    <div class="status-card green">
+      <h3>On Track</h3>
+      <p>1 child</p>
+    </div>
+    <div class="status-card yellow">
+      <h3>Needs Attention</h3>
+      <p>1 child</p>
+    </div>
+    <div class="status-card red">
+      <h3>At Risk</h3>
+      <p>0 children</p>
+    </div>
+  </section>
+
+  <!-- PRIORITY ALERTS -->
+  <section class="alerts">
+    <h2>Priority Alerts</h2>
+
+    <div class="alert warning">
+      <strong>⚠ Math Alert</strong>
+      <p>Kemi is struggling with fractions and missed 3 assignments this week.</p>
+      <button>Help Kemi now</button>
+    </div>
+
+    <div class="alert success">
+      <strong>✅ Positive Update</strong>
+      <p>Great improvement in reading comprehension.</p>
+      <button>View progress</button>
+    </div>
+  </section>
+
+  <!-- WEEKLY ACTIONS -->
+  <section class="actions">
+    <h2>What you should do this week</h2>
+
+    <ul>
+      <li>
+        <input type="checkbox" />
+        Spend 15 minutes on Math (Fractions)
+      </li>
+      <li>
+        <input type="checkbox" />
+        Review 2 missed lessons
+      </li>
+      <li>
+        <input type="checkbox" />
+        Message teacher about Math
+      </li>
+    </ul>
+  </section>
+
+  <!-- CHILDREN OVERVIEW -->
+  <section class="children">
+    <h2>Your Children</h2>
+
+    <div class="child-card">
+      <div>
+        <h3>Kemi <span>Age 8</span></h3>
+        <p class="status yellow">Needs help with Mathematics</p>
+      </div>
+      <button>View details</button>
+    </div>
+
+    <div class="child-card">
+      <div>
+        <h3>Daniel <span>Age 10</span></h3>
+        <p class="status green">On track with English</p>
+      </div>
+      <button>View details</button>
+    </div>
+  </section>
+
+</main>
+
+</body>
+</html>
